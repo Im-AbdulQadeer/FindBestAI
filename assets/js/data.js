@@ -279,6 +279,18 @@ const TRENDING = [
 
 const ARTICLES = [
   {
+    slug: 'jensen-huang-returns-nvidia-sp-downgrade-warning',
+    emoji: '🏢',
+    image: '/assets/uploads/jensen-huang-returns-nvidia-sp-downgrade-warning.png',
+    thumb: 'linear-gradient(135deg,#14532d,#450a0a)',
+    cat: 'AI NEWS',
+    date: 'November 28, 2026',
+    title: "Jensen Huang’s Return and S&P’s Downgrade Warning: Inside the Leadership Crisis Shaking Nvidia", excerpt: "Nvidia reinstated Jensen Huang on November 23. Two days later S&P put its AA rating on CreditWatch negative. Here's what was said, what's unresolved and what a downgrade means.", keywords: 'Jensen Huang, Nvidia, S&P Global, credit rating, CreditWatch, Nvidia CEO',
+    readTime: '12 MIN READ',
+    author: 'Find Best AI Editorial', authorRole: 'AI News & Markets Desk', authorEmoji: '🏢',
+    tags: ['Jensen Huang','Nvidia','S&P Global','Credit Rating','AI News']
+  },
+  {
     slug: 'riemann-hypothesis-ai-proof-claim-anthropic',
     emoji: '🧮',
     image: '/assets/uploads/riemann-hypothesis-ai-proof-claim-anthropic.png',
