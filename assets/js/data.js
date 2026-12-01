@@ -279,6 +279,18 @@ const TRENDING = [
 
 const ARTICLES = [
   {
+    slug: 'anthropic-delays-next-ai-model-post-quantum-encryption-research',
+    emoji: '🔐',
+    image: '/assets/uploads/anthropic-delays-next-ai-model-post-quantum-encryption-research.png',
+    thumb: 'linear-gradient(135deg,#1e1b4b,#7c2d12)',
+    cat: 'AI NEWS',
+    date: 'December 1, 2026',
+    title: "Anthropic Delays Its Next AI Model and Flags Weak Spots in Post-Quantum Encryption: What It Means", excerpt: "Anthropic delayed its next model's pretraining by at least six weeks and published four lattice-cryptography papers. Here's what was announced, why it isn't a break, and what to watch.", keywords: 'Anthropic, post-quantum cryptography, ML-KEM, Dario Amodei, AI safety delay',
+    readTime: '12 MIN READ',
+    author: 'Find Best AI Editorial', authorRole: 'AI News Desk', authorEmoji: '🔐',
+    tags: ['Anthropic','Post-Quantum Cryptography','ML-KEM','AI Safety','AI News']
+  },
+  {
     slug: 'jensen-huang-returns-nvidia-sp-downgrade-warning',
     emoji: '🏢',
     image: '/assets/uploads/jensen-huang-returns-nvidia-sp-downgrade-warning.png',
