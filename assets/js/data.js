@@ -279,6 +279,18 @@ const TRENDING = [
 
 const ARTICLES = [
   {
+    slug: 'nsa-tech-giants-post-quantum-encryption-warning',
+    emoji: '🛡️',
+    image: '/assets/uploads/nsa-tech-giants-post-quantum-encryption-warning.png',
+    thumb: 'linear-gradient(135deg,#0f172a,#7f1d1d)',
+    cat: 'AI NEWS',
+    date: 'December 4, 2026',
+    title: "Tech Giants and the NSA Urge a Faster Switch to Post-Quantum Encryption: What the AI Warning Really Means", excerpt: "The NSA and eight tech firms urge faster post-quantum encryption, yet a joint government statement sees no immediate threat. What was said, what conflicts, what to do.", keywords: 'NSA, post-quantum cryptography, encryption, tech giants, CISA, ML-KEM',
+    readTime: '12 MIN READ',
+    author: 'Find Best AI Editorial', authorRole: 'AI News Desk', authorEmoji: '🛡️',
+    tags: ['NSA','Post-Quantum Cryptography','Encryption','Tech Giants','AI News']
+  },
+  {
     slug: 'anthropic-delays-next-ai-model-post-quantum-encryption-research',
     emoji: '🔐',
     image: '/assets/uploads/anthropic-delays-next-ai-model-post-quantum-encryption-research.png',

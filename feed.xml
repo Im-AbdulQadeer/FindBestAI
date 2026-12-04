@@ -5,9 +5,16 @@
     <link>https://findbestai.app/blog/</link>
     <description>AI tools reviews, comparisons, and guides — updated weekly.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 03 Oct 2026 06:32:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 09:00:00 +0000</lastBuildDate>
     <atom:link href="https://findbestai.app/feed.xml" rel="self" type="application/rss+xml"/>
 
+    <item>
+      <title>Tech Giants and the NSA Urge a Faster Switch to Post-Quantum Encryption: What the AI Warning Really Means</title>
+      <link>https://findbestai.app/blog/nsa-tech-giants-post-quantum-encryption-warning/</link>
+      <description>The NSA and eight tech firms urge faster post-quantum encryption, yet a joint government statement sees no immediate threat. What was said, what conflicts, what to do.</description>
+      <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
+      <guid>https://findbestai.app/blog/nsa-tech-giants-post-quantum-encryption-warning/</guid>
+    </item>
     <item>
       <title>Anthropic Delays Its Next AI Model and Flags Weak Spots in Post-Quantum Encryption: What It Means</title>
       <link>https://findbestai.app/blog/anthropic-delays-next-ai-model-post-quantum-encryption-research/</link>
